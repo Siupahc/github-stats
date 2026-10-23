@@ -134,25 +134,25 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #c22d40; 
-  width: 48.568%;
+  width: 48.587%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 20.195%;
+  width: 20.188%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 15.000%;
+  width: 14.995%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 8.334%;
+  width: 8.331%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 1.807%;
+  width: 1.806%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 1.431%;
+  width: 1.430%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 1.404%;
+  width: 1.403%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
   width: 0.832%;
@@ -164,7 +164,7 @@ div.ellipsis {
   width: 0.483%;
 " class="progress-item"></span><span style="
   background-color: #3D6117; 
-  width: 0.300%;
+  width: 0.299%;
 " class="progress-item"></span><span style="
   background-color: #adb2cb; 
   width: 0.189%;
@@ -194,7 +194,7 @@ div.ellipsis {
   width: 0.040%;
 " class="progress-item"></span><span style="
   background-color: #DA3434; 
-  width: 0.019%;
+  width: 0.018%;
 " class="progress-item"></span><span style="
   background-color: #c44536; 
   width: 0.018%;
@@ -248,7 +248,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Scala</span>
-  <span class="percent">48.57%</span>
+  <span class="percent">48.59%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -264,7 +264,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">20.20%</span>
+  <span class="percent">20.19%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -280,7 +280,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Jupyter Notebook</span>
-  <span class="percent">15.00%</span>
+  <span class="percent">14.99%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
