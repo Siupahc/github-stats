@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #c22d40; 
-  width: 43.483%;
+  width: 43.473%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 18.213%;
+  width: 18.208%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 15.254%;
+  width: 15.250%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 12.641%;
+  width: 12.637%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 3.398%;
+  width: 3.397%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 1.206%;
+  width: 1.205%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
   width: 1.183%;
@@ -167,13 +167,13 @@ div.ellipsis {
   width: 0.407%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.385%;
+  width: 0.384%;
+" class="progress-item"></span><span style="
+  background-color: #3D6117; 
+  width: 0.278%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
   width: 0.269%;
-" class="progress-item"></span><span style="
-  background-color: #3D6117; 
-  width: 0.252%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.198%;
@@ -257,7 +257,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Scala</span>
-  <span class="percent">43.48%</span>
+  <span class="percent">43.47%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -439,6 +439,22 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
+      style="fill: #3D6117;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">TeX</span>
+  <span class="percent">0.28%</span>
+</li>
+<li style="animation-delay: 2100ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
       style="fill: #89e051;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -450,22 +466,6 @@ div.ellipsis {
   ></path></svg>
   <span class="lang">Shell</span>
   <span class="percent">0.27%</span>
-</li>
-<li style="animation-delay: 2100ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #3D6117;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">TeX</span>
-  <span class="percent">0.25%</span>
 </li>
 <li style="animation-delay: 2250ms;">
   <svg 
